@@ -1,23 +1,30 @@
 # Publishing the Wiki
 
-The English wiki source is stored in the main project as `wiki/*.md`, but GitHub's live wiki is a separate repository such as `OWNER/Spek.wiki.git`.
+**Important:** This page documents two different targets. Neither a ZIP update nor a local Spek compilation performs a GitHub push.
 
-## Initialize
+## A. Spek software documentation Wiki (this Wiki)
 
-1. Create/push the main Spek repository.
-2. Enable **Wikis** in the repository settings.
-3. Create an initial `Home` page in the GitHub Wiki UI so its separate Git repository exists.
-4. Ensure that you have wiki write permission.
+Its editable source is in the **Spek main repository** under `wiki/*.md`; GitHub serves the live Wiki from the separate `OWNER/Spek.wiki.git` repository. To publish documentation changes:
 
-## Preview and sync
+1. Review the proposed Markdown diffs in a local Spek checkout.
+2. Enable **Wikis** for the Spek repository if not already enabled.
+3. Create a `Home` page using the GitHub Wiki UI if the Wiki Git repository does not exist.
+4. Update the source `wiki/` pages in the main repository.
+5. Use the existing sync script first **without** `--push` to inspect the local diff, then with `--push` only after review.
 
 ```bash
-./scripts/sync-wiki.sh OWNER/Spek         # local diff only
-./scripts/sync-wiki.sh OWNER/Spek --push  # explicit remote push
+./scripts/sync-wiki.sh OWNER/Spek
+./scripts/sync-wiki.sh OWNER/Spek --push
 ```
 
-The script clones the current wiki, copies local Markdown pages without deleting unknown remote pages, commits changes and (only with `--push`) pushes to the wiki's default branch.
+Do **not** extract an archived `.git/` directory over an existing local clone: it can overwrite branch metadata or the origin remote. The updated documentation ZIP intentionally excludes `.git/`.
 
-Do not use the wiki as a place for unpublished, confidential scientific data. Keep updates reviewed in the main repo first.
+## B. Kristal knowledge Wiki (distinct repository)
 
-GitHub reference: <https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages>.
+The public Kristal knowledge Wiki is intended for `Rejean-McCormick/kristal-public.wiki.git`, **not** Spek's documentation Wiki. Its Markdown pages are built from approved Kristal semantic projections via **SemantiK Architect and Spek's optional Arketype Wiki overlay**.
+
+A Wiki draft is not a publication: it must be reviewed, C1/C2/C3 gates must pass, and the target repository Wiki must be enabled/initialized before an authorized Git push. The current overlay deliberately does **not** automate that final push.
+
+See [[Wiki Draft Workflow]] and [[Epistemic and Security Boundaries]].
+
+GitHub documentation: <https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages>.

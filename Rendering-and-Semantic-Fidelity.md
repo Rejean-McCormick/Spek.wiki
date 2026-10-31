@@ -44,6 +44,10 @@ python -m spek verify-site dist
 
 The test suite checks the semantic slots against all renderers, PDF extraction and paging, Unicode refusal behavior, localization, manifest integrity and protected publication boundaries.
 
+## Separate Wiki Markdown channel
+
+The optional `build-wiki` overlay consumes validated Spek article/realization inputs and composes **private Markdown pages**, with a separate SHA-256 draft manifest. It does **not** claim visual or file parity with the shipped HTML/PDF/TeX `SpekDocument` renderer, nor does it produce a public Wiki automatically. See [[Wiki Draft Workflow]].
+
 ## Release boundaries
 
 The code remains an experimental derived publishing adapter. No canonical mutations, state activation, cross-language certification, or public publishing rights are implied by a successful build.

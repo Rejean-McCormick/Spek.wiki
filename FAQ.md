@@ -31,3 +31,15 @@ Wiki **source files** live in `wiki/`. The published GitHub Wiki is a second Git
 ### Why no license file?
 
 The intellectual-property owner has not selected a distribution license. No open-source grant is assumed; see `LICENSE-DECISION.md`.
+
+### Does Spek write the prose for a Kristal Wiki?
+
+No. **SemantiK Architect** produces bounded expressions from an explicit semantic communication request; **Spek** arranges already supplied realizations into typed layouts selected in accordance with **Arketype**. The content-selection step is owned upstream by the Kristal publication process. See [[Kristal Wiki Architecture]].
+
+### Can I run `build-wiki` on a clean Spek 0.5 checkout?
+
+Not without the optional Spek/Arketype Wiki overlay. The clean snapshot ships eight layouts and HTML/PDF/TeX compilation, while the separately prepared extension adds the `build-wiki`, `verify-wiki`, and `list-wiki-templates` CLI commands.
+
+### Does a successful Wiki draft mean the GitHub Wiki is online?
+
+No. Draft compilation and SHA-256 verification are local checks. Signed publication approvals, GitHub Wiki activation, and a separate authorized push are still required.

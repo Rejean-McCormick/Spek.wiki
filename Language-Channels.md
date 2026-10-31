@@ -14,3 +14,7 @@ python -m spek build --realizations ai-realizations.json --out dist-ai
 The sample is **illustrative**, and does not represent a real AI model invocation. It demonstrates the format and the isolation rule only. Review provenance is not independently authenticated by Spek.
 
 See `docs/LANGUAGE_CHANNELS.md` and [Source Explorer](Source-Explorer).
+
+## Policy for Arketype-driven Kristal Wiki
+
+The optional Wiki integration requires **SemantiK-supplied qualified realizations** in its real (non-demonstration) path. Existing AI/manual fixture channels remain useful for other Spek use cases, but must not silently impersonate SemantiK or be promoted to a real Wiki release. Spek checks declared provenance for consistency; a trusted upstream process still verifies that the supplied SemantiK RuntimeSet is genuinely released. See [[SemantiK Integration]] and [[Wiki Draft Workflow]].

@@ -26,6 +26,10 @@ Entries can declare `fixture`, `reviewed`, or `qualified`. **These are input dec
 - The imported historical SemantiK fixture never invents missing translations.
 - Translating label text does **not** change the unit IDs or evidence references.
 
+## SemantiK-based Wiki realizations (optional overlay)
+
+For a real Wiki draft, the extension requires each used key to carry a declared SemantiK channel and a qualified realization with `request_id` and `runtime_set_id`. These are **input consistency checks** only; a separate trusted workflow must authenticate the actual RuntimeSet, review provenance, and grant disclosure permission. A missing FR/EN/IT rendering is not created by another language or by the template.
+
 ## Future qualification
 
 An independently verified SemantiK integration should pin the RuntimeSet, preserve request identity, validate terminology, and record signed or otherwise authenticated review outcomes. Spek cannot perform that verification today.

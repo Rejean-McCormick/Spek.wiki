@@ -1,8 +1,10 @@
-# SemantiK Integration
+# SemantiK Architect Integration
 
-SemantiK provides **short linguistic realizations**. Spek provides the **editorial composition** that makes those realizations coherent and scannable without asking the language generator to invent multi-paragraph reasoning.
+**SemantiK Architect articulates explicitly selected meaning. Spek composes the supplied results.** SemantiK is not a fact selector or a page-layout engine; Spek is not a natural-language generator.
 
-## Import the historical test fixture
+## Existing Spek importer (shipped 0.5)
+
+The historical prototype fixture is imported using:
 
 ```bash
 python -m spek import-semantik \
@@ -11,13 +13,20 @@ python -m spek import-semantik \
   --out semantik-import.json
 ```
 
-The importer accepts the known `cases` JSON shape and an explicit mapping of case ID to realization key and language. It retains request/runtime metadata when available. All imported entries are marked `fixture`: a successful prototype status is **not** a certification of GF grammar, PGF runtime, or linguistic equivalence.
+The importer accepts a documented `cases` shape plus an explicit mapping from case ID to phrase key/language. It preserves supplied request/runtime metadata and marks historical prototype entries **`fixture`**; the importer is not a live SemantiK invocation or a GF/PGF certification.
 
-## Requirements for a qualified live bridge
+## Kristal Wiki pipeline (optional integration overlay)
 
-- Upstream-approved read-only derived projection of Kristal state.
-- Verified canonical state identity/commitment by the owning Framework workflow.
-- Versioned SemantiK RuntimeSet, request/response identities, supported language declarations, reviewed expressions.
-- Independent scientific, linguistic and disclosure permissions for release.
+1. Kristal-Manager selects public-eligible assertions; the selection authority remains upstream.
+2. An upstream adapter makes an explicit `semantik.kristal-v6.communication-projection/1.0` for SemantiK. The `KristalV6Acl` validates source-reference traceability; it does **not** infer communicative obligations from raw Kristal states.
+3. SemantiK's released, pinned runtime realizes short, bounded `CommunicationRequest` obligations. Its `CommunicationResult` includes coverage, source references, deterministic result ID and RuntimeSet identity.
+4. The upstream integrator binds reviewed outputs to exact Spek `realization_key` values in `kristal.layout-realizations/0.1`, using `channel: semantik_architect`, `request_id` and `runtime_set_id` where applicable.
+5. Spek validates `kristal.layout-article-source/0.1` and composes its chosen typed slots into a **private Wiki Markdown draft**. It does not call SemantiK automatically in the current overlay.
 
-These integrations are future work; refer to [[Roadmap]].
+The Kristal adapter described in step 2 consumes a **portable v6 communication projection**, not arbitrary state v9 JSON. A deliberate upstream mapping is required. See [[Kristal Wiki Architecture]] and [[Wiki Draft Workflow]].
+
+## Release boundary
+
+Input labels such as `qualified` and `reviewed` are declarations; Spek does not authenticate SemantiK release evidence, linguistic equivalence, signatures, C1/C2/C3 gates or disclosure rights. Unsupported language/RuntimeSet, missing obligations, incomplete realization keys or absent source references must **block**, never trigger a template or AI prose fallback.
+
+See [SemantiK Architect](https://github.com/Rejean-McCormick/SemantiK-Architect), [[Realizations and Languages]] and [[Epistemic and Security Boundaries]].

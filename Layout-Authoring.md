@@ -1,36 +1,36 @@
 # Layout Authoring
 
-Spek's contracts encode **semantics required for a representation**; CSS and format-specific rendering are separate.
+A Spek layout is a versioned contract for **what typed information can be represented**, not a generic request to write prose. Layouts may arrange content, but may not select Kristal assertions or fill missing evidence or uncertainty.
 
-## Contract shape
+## Contract example
 
 ```json
 {
   "format": "kristal.editorial-layout/0.1",
   "id": "result-card",
   "version": "1.0.0",
-  "slots": {
-    "claim": {"allowed_kinds": ["claim"], "min": 1, "max": 1}
-  }
+  "slots": {"claim": {"allowed_kinds": ["claim"], "min": 1, "max": 1}}
 }
 ```
 
-This is a deliberately shortened example. A real contract needs its full set of slots, as in `layouts/result-card.json`.
+This is a shortened illustration, not a full layout. Use the eight complete definitions in `layouts/*.json` as the authoritative contracts.
 
 ## Safe authoring process
 
-1. Define the reader's purpose and the logical flow.
-2. Define required and optional typed slots and cardinality.
-3. Decide how proof, applicability, uncertainty, objections, and provenance are visible.
-4. Add a renderer branch in `spek/render.py` for HTML, TeX, and PDF.
-5. Add label translations in `spek/locale.py`.
-6. Create representative source + realization fixtures and negative tests.
-7. Compare reading order, identity, and omissions across formats and languages.
+1. Define the reader question and the intended semantic structure.
+2. Declare typed slots, minimum/maximum cardinalities and ordering.
+3. Keep evidence, limitations, applicability, objections and provenance visible.
+4. Implement each admitted renderer in `spek/render.py` and translations in `spek/locale.py`.
+5. Supply fixture data and negative tests for missing/extra/wrong-kind slots.
+6. Compare the trace and reading order across HTML, PDF, XeLaTeX and `document.json`.
+7. When supporting the optional Wiki extension, extend `spek/wiki.py` and register the layout under an explicit Arketype profile only when applicable.
 
-## Layout versioning
+## Archetypes are not layouts
 
-Breaking changes to required slots or meaning should produce a new version. Visual changes that preserve meaning can be evaluated separately. Version IDs in the output manifest permit regression comparisons.
+An **Arketype** identifies a content-structure profile; a **Spek layout** defines typed reader presentation slots. The optional Wiki profile registry only maps compatibility (`preferred_layout`, `allowed_layouts`). It does not copy, weaken or replace Spek's contracts. A layout is never allowed to manufacture an assertion in order to satisfy a slot.
 
-## Current limitation
+See [[Wiki Templates by Archetype]] and [[Epistemic and Security Boundaries]].
 
-The JSON layout library is **not yet** a generic interpreter for arbitrary custom designs. Three named renderer implementations are provided. Generalized rendering is planned but not implied.
+## Versioning and current implementation
+
+Breaking semantic/cardinality changes require a new layout version. Spek 0.5.0 has eight explicit implemented layouts; an arbitrary JSON layout does **not** become automatically renderable. The Wiki Markdown renderer is available only after installing the separate integration overlay.

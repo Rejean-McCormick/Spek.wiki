@@ -10,7 +10,7 @@ A stable identifier, type (`claim`, `premise`, `qualification`, etc.), epistemic
 
 ## Realization
 
-A localized short expression bound by `realization_key`, `language`, and declared qualification state. SemantiK can eventually provide these; the present demo uses manually prepared fixture sentences.
+A localized short expression bound by `realization_key`, `language`, and declared qualification state. SemantiK Architect can supply these through an explicit upstream bridge; the shipped demo uses manually prepared fixture sentences. The optional Wiki integration accepts frozen qualified declarations but does not itself invoke SemantiK.
 
 ## Layout
 
@@ -27,3 +27,7 @@ HTML, PDF, and XeLaTeX are derived representations. Their manifest records sourc
 ## Publication versus activation
 
 Local build, language verification, scientific review, disclosure authorization, public deployment and Kristal activation are distinct, governed actions. Neither CI success nor a `production_candidate` manifest permits skipping the upstream gates.
+
+## Arketype profile and Wiki page
+
+An Arketype profile is a content-structure compatibility choice, **not** a new Spek layout contract. In the optional Wiki extension it constrains which of the eight Spek layouts may appear in a page. Spek assembles the selected sections into GitHub Wiki Markdown only after the upstream owner has supplied typed units and realizations. See [[Wiki Templates by Archetype]].

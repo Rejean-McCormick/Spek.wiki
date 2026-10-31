@@ -18,3 +18,7 @@ Preconstructed AI text ──┘            + Source Explorer
 **One channel per phrase:** `semantik_architect` OR `ai_preconstructed`; legacy v0.3 fixtures remain labeled `legacy`. A static publication can carry provenance, but cannot automatically enforce a remote reader policy.
 
 See [Source Connectors](Source-Connectors) and [Language Channels](Language-Channels). More precise source code: `docs/STANDALONE_AND_CONNECTORS.md`.
+
+## Optional Kristal Wiki orchestration
+
+Spek remains a standalone publishing product; in a Kristal deployment it is an invoked presentation component, **not** a subordinate knowledge authority. Arketype selects compatible editorial profiles, SemantiK supplies bounded language realizations, and the Manager coordinates eligibility and public deployment. None of these services are implicitly invoked by the shipped Spek 0.5 command `build`. See [[Kristal Wiki Architecture]].

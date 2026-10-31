@@ -1,6 +1,6 @@
 # Article Source Format
 
-The article source is a **derived editorial adapter**, not the canonical Kristal data format.
+The article source is a **derived editorial adapter**, not the canonical Kristal data format. It binds already selected content into Spek slots; it is not a raw Kristal→article inference format.
 
 ## Main sections
 
@@ -27,7 +27,7 @@ The article source is a **derived editorial adapter**, not the canonical Kristal
 }
 ```
 
-These IDs must refer to declared units/evidence of the right kind. All heading/text realization keys need all selected languages. Slots reject missing mandatory members and extra role names. The full working fixture is `examples/article.json`.
+These IDs must refer to declared units/evidence of the right kind. All heading/text realization keys need all selected languages. Slots reject missing mandatory members and extra role names. The full working fixture is `examples/article.json`. The optional Wiki extension keeps this source format unchanged and adds an independent Arketype profile binding (for a collection: `<slug>/archetype.json`).
 
 ## Evidential obligations
 
@@ -36,3 +36,7 @@ A result card's evidence must also appear in its claim's evidence references. Ar
 ## Source identity
 
 The optional `--state-snapshot` mode compares a pinned state reference and claimed digest to supplied v9 snapshot **metadata**. This is **not** a cryptographic rehash of a Kristal JCS commitment. See [[Epistemic and Security Boundaries]].
+
+## Wiki page composition (optional overlay)
+
+`build-wiki` consumes the same `article.json` and `realizations.json` but requires an explicit `--archetype` and a declared section layout allowed by that profile. Arketype compatibility never bypasses required Spek slots. The output is a **new, private Markdown draft** with a SHA-256 manifest; it does not mutate canonical Kristal state. See [[Wiki Draft Workflow]].

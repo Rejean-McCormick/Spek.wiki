@@ -1,17 +1,33 @@
-# Roadmap
+# Roadmap and Integration Status
 
-**0.1 (included):** Three typed layouts, FR/EN/IT output, local HTML/PDF/TeX, manifest validation, fixture SemantiK importer, CI preview and protected deployment template, English wiki.
+This page distinguishes what is shipped in Spek from an optional integration prepared for Kristal Wiki. It is **not** a certificate of release.
 
-**0.2 (delivered):** Shared SpekDocument projection, Unicode PDF handling, evidence and identifier parity, localized metadata, and pagination tests.
+## Shipped Spek 0.5.0 (as inspected)
 
-**0.3 (planned):** Generalized layout interpreter, authoring helpers, JSON schemas, responsive accessibility tests, and better diagnostic reports.
+- Three scientific layouts: `result-card`, `argument-map`, `comparison`.
+- Five educational layouts: `concept-card`, `learning-path`, `evidence-comparison`, `observation-inference`, `chronology`.
+- Strict FR/EN/IT realization keys, HTML/PDF/XeLaTeX outputs and sidecar `document.json`.
+- Source Explorer, verified site manifests, local compilation, curated connector previews.
+- A separate, manually initiated GitHub Pages publication workflow and Spek software Wiki source.
 
-**0.3 (proposed):** Upstream-approved canonical identity/commitment verification, authenticated SemantiK RuntimeSet provenance, terminology checks and multilingual equivalence review records.
+## Optional integration overlay: Kristal Wiki / Arketype
 
-**0.4 (proposed):** Scientific citation formats, bibliographic metadata, JATS/Crossref/DOI-ready exports, release provenance and archives.
+A separate code overlay (not part of the clean Spek 0.5.0 snapshot) implements:
 
-**Beyond:** Only after independent validation and owner authorization would production-critical use be appropriate. This document is a roadmap, not a certification statement or delivery commitment.
+- `spek.wiki-archetype-templates/1.0` — compatibility profiles for 19 Arketype slugs;
+- CLI: `list-wiki-templates`, `build-wiki`, `verify-wiki`;
+- typed GitHub Wiki Markdown candidate pages and integrity manifests;
+- integration hooks in Kristal-Manager and `kristal-public` for **private** collection drafts.
 
-## v0.5 milestone
+See [[Wiki Templates by Archetype]] and [[Wiki Draft Workflow]].
 
-Five educational layouts, local-curated Ekole/Kompose adapters, privacy boundary tests and trilingual example; live API hooks and real institutional review remain future work.
+## Still required for real publication
+
+1. Trusted adapter from approved Kristal assertions to explicit SemantiK communication projections.
+2. SemantiK rendering with a released RuntimeSet supporting the requested content and language, plus independently checked coverage/provenance.
+3. Mapping of the SemantiK results to Spek typed article slots and exact realization keys.
+4. Verification of Framework identity/integrity, C1/C2/C3 publication gates and disclosure/linguistic review.
+5. Separate, authorized push of reviewed Wiki Markdown to the GitHub Wiki repository, after enabling the Wiki.
+6. Dedicated versioned Spek layouts for specialized topology, taxonomy or mathematical representations not faithfully captured by the current eight.
+
+No general article planner, live Kristal publishing authority, implicit language fallback, arbitrary-layout interpreter or public Wiki deployment is claimed by the current integration.

@@ -5,27 +5,31 @@
 - [[Core Concepts]]
 - [[FAQ]]
 
-**Interoperability**
+**Kristal Wiki integration**
+- [[Kristal Wiki Architecture]]
+- [[Wiki Templates by Archetype]]
+- [[Wiki Draft Workflow]]
+- [[SemantiK Integration]]
+
+**Editorial model**
+- [[Layout Catalog]]
+- [[Layout Authoring]]
+- [[Article Source Format]]
+- [[Realizations and Languages]]
+- [[Rendering and Semantic Fidelity]]
+- [[Source Explorer]]
+
+**Connectors and education**
 - [[Standalone Architecture]]
 - [[Source Connectors]]
 - [[Language Channels]]
-
-**Education**
 - [[Educational Layout Pack]]
 - [[Ekole Integration]]
 - [[Kompose Integration]]
 - [[Educational Privacy]]
 
-**Design**
-- [[Layout Catalog]]
-- [[Layout Authoring]]
-- [[Article Source Format]]
-- [[Realizations and Languages]]
-- [[Source Explorer]]
-
-**Operations**
+**Publication and operation**
 - [[Local Build and Verification]]
-- [[SemantiK Integration]]
 - [[GitHub Publishing]]
 - [[Publishing the Wiki]]
 - [[Epistemic and Security Boundaries]]
@@ -34,5 +38,3 @@
 **Project**
 - [[Roadmap]]
 - [[Contributing]]
-
-* [[Rendering and Semantic Fidelity]]

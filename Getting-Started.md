@@ -39,3 +39,15 @@ Use [[Layout Catalog]] and [[Article Source Format]] for field-level details. A 
 ## Try the educational preview (v0.5)
 
 On Windows: `scripts\demo-education.bat`. Elsewhere see [[Ekole Integration]] and [[Kompose Integration]]. All content is fictional and remains local preview only.
+
+## Optional: draft a Kristal Wiki page with Arketype layouts
+
+The following commands require the separate **Spek Wiki/Arketype integration overlay**; they are not included in a clean Spek 0.5 checkout. From the Spek repository:
+
+```powershell
+python -m spek list-wiki-templates
+python -m spek build-wiki --source examples/article.json --realizations examples/realizations.json --archetype composition-hybride --slug spek-demo --language fr --out C:\private\spek-wiki-demo --demonstration
+python -m spek verify-wiki C:\private\spek-wiki-demo
+```
+
+The resulting files are **private, non-publishable demonstration pages**. Real Kristals require a validated `--state-snapshot`, a consistent SemantiK realization bundle and external publication approval. See [[Wiki Draft Workflow]].

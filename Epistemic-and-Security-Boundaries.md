@@ -7,6 +7,8 @@
 | Canonical state authoring | Kristal upstream authority, not Spek |
 | Evidence and claim qualification | Scientific/Framework governance |
 | Per-language sentence realization | SemantiK or reviewed supplier |
+| Arketype profile selection | Upstream editorial / structure owner |
+| GitHub Wiki Markdown composition | Spek optional Wiki renderer |
 | Layout composition | Spek's typed slot compiler |
 | Public disclosure consent | Authorized owner/release process |
 | Pages deployment | Explicitly protected GitHub workflow |
@@ -23,3 +25,10 @@ No verification of JCS commitment from canonical source bytes, no scientific pee
 ## Security hygiene
 
 Never place raw private state dumps, credentials, unapproved research material, or PII in `published-site/`, reports, or public wiki pages. Protect the `public-pages` environment with required reviewers and minimal workflow permissions.
+
+## Specific Wiki cautions
+
+- An Arketype label or a successful Spek template verification never authorizes a claim or creates evidence.
+- A SemantiK `qualified` field in `realizations.json` is not a cryptographic RuntimeSet attestation.
+- Markdown Wiki drafts may contain identifying or confidential rendered text even if internal source IDs and locators are omitted. Human disclosure review remains necessary.
+- The `kristal-public` collection, Spek's own software wiki, and the `kristal-public.wiki.git` publishing repository are **different locations**. Never push a private draft to any of them without separate review and approval.

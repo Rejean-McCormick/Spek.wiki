@@ -1,35 +1,26 @@
 # Layout Catalog
 
-The first Spek library contains three reusable editorial layouts. Their authoritative typed contracts live in `layouts/`.
+Spek 0.5.0 ships **eight reusable editorial layouts**. The authoritative versioned, typed contracts live in `layouts/*.json` in the main Spek repository; cardinalities and allowed kinds are checked by the compiler. These contracts are shared by HTML, PDF and XeLaTeX rendering.
 
-## 1. Result card (`result-card`)
+| Layout ID | Purpose | Typical structure |
+| --- | --- | --- |
+| `result-card` | Finding with boundaries | Claim, conditions, evidence, uncertainty, optional implications |
+| `argument-map` | Explicit reasoning | Thesis, premises, inference, conclusion, objections |
+| `comparison` | Two approaches against criteria | Topic, criteria, approaches A/B, synthesis, limitations |
+| `concept-card` | Explain a concept | Definition, examples/counterexamples, context, limits |
+| `learning-path` | Guided learning or procedure | Objective, prerequisites, ordered steps, reflection, limits |
+| `evidence-comparison` | Compare distinct source perspectives | Question, sources A/B, perspectives, synthesis, limits |
+| `observation-inference` | Separate observation from explanation | Observations, interpretation, verification, limits |
+| `chronology` | Document ordered events | Context, events, optional interpretation, limits |
 
-**Reader's question:** What was found, under what conditions, based on which evidence, and with what uncertainty?
+The precise required/optional slots and per-slot cardinalities **must be read from each layout contract**; this overview is not a substitute for the JSON schemas. For example, a `result-card` requires explicit evidence links, while a `chronology` must not invent causality between adjacent events.
 
-**Mandatory:** `claim` (1), `conditions` (1), `evidence` (1–4), `uncertainty` (1–2). **Optional:** `implications` (0–2).
+## Which layout for a Kristal Wiki page?
 
-**Structure:** finding banner → conditions and evidence cards → limitation and implications. The claim's `evidence_refs` must explicitly include each evidence item in the card.
+The optional Arketype Wiki overlay records 19 Arketype profiles with preferred and admitted layouts in `wiki-templates/archetype-profiles.json`. It **does not add new slot rules** or derive scientific facts from a page template. A single article can contain several compatible sections.
 
-## 2. Argument map (`argument-map`)
+See [[Wiki Templates by Archetype]] and [[Wiki Draft Workflow]]. Specialized graph, taxonomy, mathematical and topological representations may need a new versioned Spek layout rather than an artificial conversion to an existing one.
 
-**Reader's question:** What is asserted, why, and how does the reasoning progress?
+## Implementing new layouts
 
-**Mandatory:** `thesis` (1), `premises` (1–4), `inference` (1), `conclusion` (1), `objection` (1–2). At least one premise must have an evidence reference.
-
-**Structure:** thesis → premises → explicit inference → conclusion, with objections visible rather than hidden.
-
-## 3. Comparison (`comparison`)
-
-**Reader's question:** How do two approaches differ against an explicit common criterion?
-
-**Mandatory:** `topic` (1), `criterion` (1–2), `approach_a` (1), `approach_b` (1), `synthesis` (1), `limitations` (1–2).
-
-**Structure:** topic and criterion → side-by-side approaches → synthesis and limitations. A comparison is not an endorsement unless the source actually makes that claim.
-
-## Creating layouts
-
-A JSON contract alone is not enough in 0.1. New IDs must be implemented in the audited HTML/TeX/PDF renderers and language label tables, and covered by tests. Read [[Layout Authoring]] for the workflow.
-
-## v0.5 educational templates
-
-Five additional layouts: concept card, learning path, evidence comparison, observation vs inference, and documented chronology. See [[Educational Layout Pack]].
+A JSON contract alone is not an executable layout. Its rendering, localization, negative tests, semantic traceability and cross-format consistency must be implemented and reviewed. See [[Layout Authoring]].
