@@ -1,4 +1,6 @@
-# Spek Wiki documentation update — 31 October 2026
+# Spek Wiki documentation update — 31 October 2026 (historical)
+
+> **Historical snapshot:** this page documents the state on 31 October. For the current 127-Kristal proposals and five deeper structural reviews, see [[Wiki Update 2026-11-02]].
 
 This documentation package is based on the supplied `Spek.wiki.zip`, the `znapshot_Spek_10311553.zip` source snapshot, the corresponding Arketype and SemantiK Architect designs discussed in the project, and the **separate** `OVERLAY_SPEK_WIKI_ARKETYPE_2026-10-31.zip` integration package.
 

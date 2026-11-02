@@ -21,10 +21,13 @@ Do **not** extract an archived `.git/` directory over an existing local clone: i
 
 ## B. Kristal knowledge Wiki (distinct repository)
 
-The public Kristal knowledge Wiki is intended for `Rejean-McCormick/kristal-public.wiki.git`, **not** Spek's documentation Wiki. Its Markdown pages are built from approved Kristal semantic projections via **SemantiK Architect and Spek's optional Arketype Wiki overlay**.
+The public Kristal knowledge Wiki is intended for `Rejean-McCormick/kristal-public.wiki.git`, **not** Spek's documentation Wiki. Its Markdown pages are built from approved Kristal semantic projections via **SemantiK Architect and Spek's Wiki/Arketype integration**.
 
 A Wiki draft is not a publication: it must be reviewed, C1/C2/C3 gates must pass, and the target repository Wiki must be enabled/initialized before an authorized Git push. The current overlay deliberately does **not** automate that final push.
 
 See [[Wiki Draft Workflow]] and [[Epistemic and Security Boundaries]].
 
 GitHub documentation: <https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages>.
+
+
+The 127 AI-authored proposals and five structural reviews are **private editorial planning artifacts**, not Markdown pages approved for public push. See [[127 Kristal Composition Registry]].

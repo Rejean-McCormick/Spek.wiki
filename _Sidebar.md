@@ -1,19 +1,23 @@
 **[Spek Home](Home)**
 
-**Start**
+**Start / local atelier**
 - [[Getting Started]]
+- [[Spek Studio User Guide]]
 - [[Core Concepts]]
 - [[FAQ]]
 
-**Kristal Wiki integration**
-- [[Kristal Wiki Architecture]]
+**Template library and Kristals**
+- [[Template Library and AI Compositions]]
+- [[127 Kristal Composition Registry]]
+- [[Five Structural Reviews]]
 - [[Wiki Templates by Archetype]]
-- [[Wiki Draft Workflow]]
-- [[SemantiK Integration]]
-
-**Editorial model**
 - [[Layout Catalog]]
 - [[Layout Authoring]]
+
+**Kristal Wiki production**
+- [[Kristal Wiki Architecture]]
+- [[Wiki Draft Workflow]]
+- [[SemantiK Integration]]
 - [[Article Source Format]]
 - [[Realizations and Languages]]
 - [[Rendering and Semantic Fidelity]]
@@ -28,7 +32,7 @@
 - [[Kompose Integration]]
 - [[Educational Privacy]]
 
-**Publication and operation**
+**Publication and operations**
 - [[Local Build and Verification]]
 - [[GitHub Publishing]]
 - [[Publishing the Wiki]]
@@ -37,4 +41,5 @@
 
 **Project**
 - [[Roadmap]]
+- [[Wiki Update 2026-11-02]]
 - [[Contributing]]

@@ -7,6 +7,10 @@
 - ReportLab for PDF (`pip install -r requirements.txt`). No network is required when building after dependencies are installed.
 - Optional XeLaTeX to typeset the emitted `.tex` files into PDFs with a TeX toolchain.
 
+## Start the graphical atelier (Windows)
+
+From the Spek root, double-click `START_SPEK.bat` or `Spek_Template_Manager.pyw`. The interface distinguishes **Open a Kristal** (read-only proposal review) from **Open an article** (actual local compilation with `article.json` + `realizations.json`). See [[Spek Studio User Guide]].
+
 ## First run
 
 ```bash
@@ -40,9 +44,9 @@ Use [[Layout Catalog]] and [[Article Source Format]] for field-level details. A 
 
 On Windows: `scripts\demo-education.bat`. Elsewhere see [[Ekole Integration]] and [[Kompose Integration]]. All content is fictional and remains local preview only.
 
-## Optional: draft a Kristal Wiki page with Arketype layouts
+## Draft a Kristal Wiki page with Arketype layouts
 
-The following commands require the separate **Spek Wiki/Arketype integration overlay**; they are not included in a clean Spek 0.5 checkout. From the Spek repository:
+These commands apply to the **integrated Spek Wiki package**, including its `build-wiki` extension. They are **not** available in an unmodified historical Spek 0.5 checkout. From the Spek repository:
 
 ```powershell
 python -m spek list-wiki-templates
@@ -51,3 +55,8 @@ python -m spek verify-wiki C:\private\spek-wiki-demo
 ```
 
 The resulting files are **private, non-publishable demonstration pages**. Real Kristals require a validated `--state-snapshot`, a consistent SemantiK realization bundle and external publication approval. See [[Wiki Draft Workflow]].
+
+
+## Browse the AI-authored registry
+
+The Spek package of 2 November 2026 includes **127 provisional Kristal proposals**, **5 deep source reviews**, and **19 reusable editorial recipes**. See [[127 Kristal Composition Registry]]. They are not finished pages or approved assignments.

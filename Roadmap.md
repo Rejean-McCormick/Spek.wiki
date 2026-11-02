@@ -1,6 +1,6 @@
 # Roadmap and Integration Status
 
-This page distinguishes what is shipped in Spek from an optional integration prepared for Kristal Wiki. It is **not** a certificate of release.
+This page distinguishes what is present in the integrated Spek package from what remains unimplemented, unapproved or unpublished for the Kristal Wiki. It is **not** a certificate of release.
 
 ## Shipped Spek 0.5.0 (as inspected)
 
@@ -10,16 +10,18 @@ This page distinguishes what is shipped in Spek from an optional integration pre
 - Source Explorer, verified site manifests, local compilation, curated connector previews.
 - A separate, manually initiated GitHub Pages publication workflow and Spek software Wiki source.
 
-## Optional integration overlay: Kristal Wiki / Arketype
+## Integrated Kristal Wiki / Arketype components
 
-A separate code overlay (not part of the clean Spek 0.5.0 snapshot) implements:
+The integrated Spek package includes:
 
 - `spek.wiki-archetype-templates/1.0` — compatibility profiles for 19 Arketype slugs;
 - CLI: `list-wiki-templates`, `build-wiki`, `verify-wiki`;
 - typed GitHub Wiki Markdown candidate pages and integrity manifests;
 - integration hooks in Kristal-Manager and `kristal-public` for **private** collection drafts.
 
-See [[Wiki Templates by Archetype]] and [[Wiki Draft Workflow]].
+Also included: **19 AI-authored editorial recipes**, **127 provisional individual plans**, and **five deep structural reviews** from portable snapshots; **122** need more detailed source analysis. The per-Kristal approved-assignment register is **empty**.
+
+See [[127 Kristal Composition Registry]], [[Five Structural Reviews]] and [[Wiki Draft Workflow]].
 
 ## Still required for real publication
 
@@ -28,6 +30,7 @@ See [[Wiki Templates by Archetype]] and [[Wiki Draft Workflow]].
 3. Mapping of the SemantiK results to Spek typed article slots and exact realization keys.
 4. Verification of Framework identity/integrity, C1/C2/C3 publication gates and disclosure/linguistic review.
 5. Separate, authorized push of reviewed Wiki Markdown to the GitHub Wiki repository, after enabling the Wiki.
-6. Dedicated versioned Spek layouts for specialized topology, taxonomy or mathematical representations not faithfully captured by the current eight.
+6. Implement and test the **19 specified specialized layout types** (networks, taxonomies, ledgers, trajectories and related forms) or revise the plan where the sources do not support them.
+7. Perform source-based detailed analyses for the remaining **122 Kristals**; bind approved assertions and exact state pins before treating a plan as validated.
 
 No general article planner, live Kristal publishing authority, implicit language fallback, arbitrary-layout interpreter or public Wiki deployment is claimed by the current integration.

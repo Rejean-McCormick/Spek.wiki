@@ -34,12 +34,25 @@ The intellectual-property owner has not selected a distribution license. No open
 
 ### Does Spek write the prose for a Kristal Wiki?
 
-No. **SemantiK Architect** produces bounded expressions from an explicit semantic communication request; **Spek** arranges already supplied realizations into typed layouts selected in accordance with **Arketype**. The content-selection step is owned upstream by the Kristal publication process. See [[Kristal Wiki Architecture]].
+No. **SemantiK Architect** produces bounded expressions from an explicit semantic communication request; **Spek** arranges already supplied realizations into typed layouts prescribed by an **AI-authored composition** and checked for compatibility with **Arketype**. The content-selection step is owned upstream by the Kristal publication process. See [[Kristal Wiki Architecture]].
 
 ### Can I run `build-wiki` on a clean Spek 0.5 checkout?
 
-Not without the optional Spek/Arketype Wiki overlay. The clean snapshot ships eight layouts and HTML/PDF/TeX compilation, while the separately prepared extension adds the `build-wiki`, `verify-wiki`, and `list-wiki-templates` CLI commands.
+No. A historical clean Spek 0.5 checkout does not include the optional Wiki commands. The integrated Spek package discussed here includes `build-wiki`, `verify-wiki`, and `list-wiki-templates`.
 
 ### Does a successful Wiki draft mean the GitHub Wiki is online?
 
 No. Draft compilation and SHA-256 verification are local checks. Signed publication approvals, GitHub Wiki activation, and a separate authorized push are still required.
+
+
+### Has the AI assigned the best templates for all 127 Kristals?
+
+Not as approved assignments. The AI authored **127 preliminary proposals** from the Manager inventory; **five** were subsequently reviewed against portable v8 sources. The other **122** require source-based analysis. `kristal-assignments.json` remains empty. See [[127 Kristal Composition Registry]].
+
+### Why can I open a Kristal but not preview its full Wiki?
+
+**Open a Kristal** displays declared metadata and an explicit proposal or review, in read-only mode. It does **not** run SemantiK, select assertions or build an article. **Open an article** with a matching `realizations.json` to enable verification and actual HTML preview. See [[Spek Studio User Guide]].
+
+### Are the 19 specialized templates implemented?
+
+No. They are structural **design specifications only**, not compiled Spek layouts. Only the eight layouts in `layouts/` are executable. See [[Five Structural Reviews]].

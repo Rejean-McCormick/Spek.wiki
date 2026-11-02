@@ -19,3 +19,14 @@
 **Wiki clone fails** — Enable Wiki and create its first `Home` page on GitHub. Check the owner/repository spelling and your authentication.
 
 **No remote GitHub repository** — The local archive is Git-ready, but GitHub account creation is an explicit external action. Follow project `docs/GITHUB_SETUP.md`.
+
+
+**The Spek `.pyw` opens but I do not know what to do** — Start with [[Spek Studio User Guide]]. Use **Open a Kristal…** for a read-only structural proposal, or **Open an article…** with `realizations.json` for a real HTML preview.
+
+**Open a Kristal does not enable Verify / HTML Preview** — Expected behavior. These actions require explicit `article.json` and `realizations.json`, which cannot be guessed from the raw Kristal.
+
+**The registry lists 127, but approved assignments are empty** — The 127 are **AI proposals**; `kristal-assignments.json` is intentionally empty until source pins, selected assertions and reviews are approved. See [[127 Kristal Composition Registry]].
+
+**A proposal references a layout that is not available** — The 19 specialized types are design specifications, not installed renderers. Do not substitute an unrelated layout or fabricate required slots.
+
+**My local Kristal differs from the source review** — The source review's raw SHA-256 pins an uploaded snapshot, not the current live canonical commitment. Reinspect the new state and obtain the necessary editorial authorization before updating an approved assignment.

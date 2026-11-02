@@ -2,35 +2,36 @@
 
 **Structured knowledge. Reusable forms. Multilingual publications.**
 
-Spek 0.5.0 is an independent, local-first **semantic publishing and layout** engine. It binds typed semantic units and supplied short realizations to eight explicit editorial layouts, and emits static HTML, PDF and XeLaTeX with traceable source references. Spek does not decide which claims are true or eligible for public release.
+Spek is a local-first semantic publishing and layout engine. It uses **eight executable typed layouts** and already supplied language realizations to compose HTML, PDF, XeLaTeX and, with the Wiki integration, private GitHub Wiki Markdown drafts. Its Source Explorer exposes provenance. Spek does **not** decide facts, choose templates by analyzing Kristals, generate missing prose or authorize publication.
 
-**Core principle:** *Crystallize the form; vary the content.* A result, comparison, chronology, concept or argument is presented as an auditable composition rather than improvised long-form prose.
+## I want to…
 
-## Start here
+- **Open Spek and understand the buttons:** [[Spek Studio User Guide]].
+- **Browse and manage the template library:** [[Template Library and AI Compositions]].
+- **Look up an AI-authored composition for a Kristal:** [[127 Kristal Composition Registry]].
+- **Understand what was actually inspected in the five source snapshots:** [[Five Structural Reviews]].
+- **Preview a real article with supplied realizations:** [[Getting Started]] and [[Wiki Draft Workflow]].
+- **Understand the publication boundary:** [[Kristal Wiki Architecture]] and [[Publishing the Wiki]].
 
-- [[Getting Started]] — Run the shipped Spek 0.5 build.
-- [[Core Concepts]] — Separate source authority, articulation, composition and publication.
-- [[Layout Catalog]] — All **eight** available layouts and their typed obligations.
-- [[Article Source Format]] — Link semantic units to Spek presentation slots.
-- [[Realizations and Languages]] — Strict FR/EN/IT expressions and provenance.
-- [[Source Explorer]] — Explore semantic origin, evidence and supplied language metadata.
-- [[GitHub Publishing]] — Review local builds before any public deployment.
+## State of the AI-authored Kristal Wiki project — 2 November 2026
 
-## Kristal → SemantiK Architect → Spek → Wiki
+| Asset | Current state |
+| --- | --- |
+| Spek rendering engine | **8 executable layouts**; article/source compiler and local preview |
+| `template_library/` | Five families; `wiki/` active and the other four declared/reserved |
+| Arketype editorial recipes | **19 candidate compositions** based on the Arketype structural vocabulary |
+| Kristal-specific proposals | **127 AI-authored preliminary proposals** from the Manager inventory |
+| Source-based structural reviews | **5** (`AI`, `Accounting`, `Aerospace`, `Aging`, `Agriculture`); **122** await detailed sources |
+| Specialized template designs | **19 specifications**, **not** executable layouts |
+| Approved per-Kristal assignments | **0** — `kristal-assignments.json` remains empty |
+| Real SemantiK-generated Wiki for the 127 | Not completed or published |
 
-A **separate, optional integration overlay** adds Markdown Wiki draft generation to Spek; it is **not part of the unmodified Spek 0.5.0 snapshot**. The integration uses **Arketype** to choose an admitted editorial structure, **SemantiK Architect** to realize explicitly selected communicative content, and **Spek** to compose those realized units into GitHub Wiki Markdown.
+A provisional AI proposal is **not** a validated assignment or a complete Wiki article. The five reviews classify **2,277 assertion occurrences** from supplied portable snapshots; this is a structural inventory, **not** proof of semantic completeness or publication approval.
 
-- [[Kristal Wiki Architecture]] — Detailed roles, data flow and trust boundaries.
-- [[Wiki Templates by Archetype]] — Correspondence between **19 Arketype profiles** and Spek's eight layouts.
-- [[Wiki Draft Workflow]] — Local commands, private staging, validation and deployment boundary.
-- [[SemantiK Integration]] — Existing fixture importer versus qualified live rendering.
+## Responsibilities
 
-**Not a live service:** updating this documentation does not install the overlay, generate real Kristal articles, authorize publication, enable a GitHub Wiki or push data to GitHub.
+**The AI analyzes Kristal source material and authors the proposed compositions.** Arketype supplies structural concepts; SemantiK Architect realizes explicitly selected meaning; **Spek displays assigned compositions and compiles already prepared typed inputs**; Kristal-Manager and upstream authorities govern C1/C2/C3 and release. The canonical Kristals remain upstream in `locals/`.
 
-## Project status and responsibility
+This documentation Wiki (`Spek.wiki`) is distinct from the target public knowledge Wiki (`kristal-public.wiki`). Updating documentation does not install software, complete SemantiK realization or push any Git repository.
 
-- **Shipped baseline:** Spek 0.5.0, eight layouts; FR/EN/IT; HTML, PDF, XeLaTeX, source traces; demonstrator and curated connectors.
-- **Optional Wiki overlay:** typed archetype profiles, private Markdown drafts and SHA-256 verification, installed separately in Spek, Manager and `kristal-public`.
-- **Not yet end-to-end:** automatic Kristal assertion selection → SemantiK requests/results → Spek realization bundles, as well as signed publication approval and wiki push.
-
-The supplied demo sentences are fixtures, **not** authenticated SemantiK RuntimeSet outputs or certified scientific results. See [[Epistemic and Security Boundaries]], [[Roadmap]] and [[Publishing the Wiki]].
+See [[Core Concepts]], [[Layout Catalog]], [[Source Explorer]], [[Roadmap]] and [[Epistemic and Security Boundaries]].

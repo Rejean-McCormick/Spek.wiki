@@ -18,9 +18,9 @@ The `quality.yml` workflow validates the project and uploads a **private workflo
 
 The workflow checks the manifest and environment secret before uploading; the deployment job needs `pages: write` and `id-token: write`. A push alone does **not** deploy.
 
-## Public Kristal Wiki composition (optional overlay)
+## Public Kristal Wiki composition (integrated local draft workflow)
 
-The optional `build-wiki` command creates **private Markdown drafts**. A collection aggregation in `kristal-public/tools/wiki_spek_collection.py` can assemble approved inputs by indexed Kristal slug, but neither operation authenticates C1/C2 signatures or pushes a Wiki. The upstream Manager must coordinate actual publication gates.
+The `build-wiki` command in the integrated Spek package creates **private Markdown drafts**. A collection aggregation in `kristal-public/tools/wiki_spek_collection.py` can assemble approved inputs by indexed Kristal slug, but neither operation authenticates C1/C2 signatures or pushes a Wiki. The upstream Manager must coordinate actual publication gates.
 
 See [[Kristal Wiki Architecture]], [[Wiki Draft Workflow]] and [[Publishing the Wiki]].
 
@@ -29,3 +29,6 @@ See [[Kristal Wiki Architecture]], [[Wiki Draft Workflow]] and [[Publishing the 
 Main code and wiki are different Git repositories. See [[Publishing the Wiki]] for first-page initialization and controlled sync.
 
 **Security:** make sure public output does not contain canonical private blobs, credentials, or sensitive provenance. The compiler cannot decide whether information may be disclosed.
+
+
+**Editorial readiness is distinct from deployment readiness:** the current registry holds 127 AI proposals, five source reviews, and zero approved per-Kristal assignments. These records do not bypass the GitHub deployment gates. See [[127 Kristal Composition Registry]].

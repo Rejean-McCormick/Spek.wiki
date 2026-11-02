@@ -31,6 +31,9 @@ PDF uses ReportLab; `.tex` is generated separately and can be typeset using XeLa
 
 Given unchanged inputs, renderers should produce repeatable files. Keep versions of the compiler, environment, font availability, and upstream realization bundles when preserving research releases.
 
-## Private Wiki drafts (separate, optional code overlay)
+## Private Wiki drafts (integrated Spek Wiki extension)
 
-After installing the Spek/Arketype Wiki extension, `python -m spek build-wiki` emits Markdown plus a distinct draft `manifest.json`; `python -m spek verify-wiki <output>` checks its inventory. This verifies local file consistency, **not** SemantiK/GF attestations, signed C1/C2/C3 approvals, Wiki activation or public deployment. See [[Wiki Draft Workflow]].
+When using the integrated Spek Wiki code, `python -m spek build-wiki` emits Markdown plus a distinct draft `manifest.json`; `python -m spek verify-wiki <output>` checks its inventory. This verifies local file consistency, **not** SemantiK/GF attestations, signed C1/C2/C3 approvals, Wiki activation or public deployment. See [[Wiki Draft Workflow]].
+
+
+**Registry check:** `python -m spek check-wiki-compositions` validates the 19 reusable recipes. It does **not** validate the 127 preliminary plans against live canonical data or approve any publication. See [[Template Library and AI Compositions]].

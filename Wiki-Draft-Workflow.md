@@ -1,6 +1,10 @@
 # Wiki Draft Workflow — Spek + SemantiK + Arketype
 
-This guide concerns the **optional Spek Wiki/Arketype integration overlay**, installed separately from Spek 0.5. The following commands do not work on an unmodified Spek 0.5 checkout.
+This guide concerns the **integrated Spek Wiki/Arketype package**, not an unmodified historical Spek 0.5 checkout. The 127 AI proposals are **not** direct `build-wiki` inputs and cannot bypass the approved content hand-off.
+
+## Before building: select a reviewed plan
+
+Inspect the 127 proposals through [[127 Kristal Composition Registry]] and the source-based analysis through [[Five Structural Reviews]]. The **AI-authored composition** determines which parts belong in which templates. A proposal does not make the source publishable, and the 19 proposed specialized templates are not executable yet.
 
 ## Inputs for one selected Kristal
 
@@ -9,7 +13,7 @@ This guide concerns the **optional Spek Wiki/Arketype integration overlay**, ins
 - `archetype.json`: a typed, explicit `spek.wiki-archetype-binding/1.0` identifying an admitted Arketype slug (used in the collection orchestration).
 - `state-snapshot.json`: the pinned v9 metadata provided for cross-checking a real source reference. This is **not** an independent JCS rehash or C1/C2 proof.
 
-The current overlay does **not** automatically produce those files from raw Kristal assertions. A trusted upstream adapter is required, including a v6-compatible SemantiK communication projection and a real RuntimeSet capable of the selected utterances.
+The current Spek package does **not** automatically produce all these files from raw Kristal assertions simply by opening a Kristal in the Studio. A trusted upstream adapter is required, including a v6-compatible SemantiK communication projection and a real RuntimeSet capable of the selected utterances.
 
 ## Discover admissible templates
 
@@ -33,15 +37,15 @@ The resulting `Home.md`, `_Sidebar.md`, `Kristal-spek-demo.md` and `manifest.jso
 ## Real, preapproved input preflight (not public publication)
 
 ```powershell
-python -m spek build-wiki --source C:\private\kristal-ai\article.json --realizations C:\private\kristal-ai\realizations.json --archetype referentiel-semantique --slug kristal-ai --language fr --state-snapshot C:\private\kristal-ai\state-snapshot.json --out C:\private\wiki-ai-draft
+python -m spek build-wiki --source C:\private\kristal-ai\article.json --realizations C:\private\kristal-ai\realizations.json --archetype modele-multiplexe --slug kristal-ai --language fr --state-snapshot C:\private\kristal-ai\state-snapshot.json --out C:\private\wiki-ai-draft
 python -m spek verify-wiki C:\private\wiki-ai-draft
 ```
 
-The example paths are illustrative and only work when the declared files and semantic data really exist and satisfy the chosen layout. The renderer rejects missing required slots, unqualified/mismatched realization metadata or unsupported sections; it does **not** invent a result.
+The example paths and archetype are **illustrative CLI inputs, not an approved projection for Kristal-AI**, and only work when real files satisfy the chosen layout. The renderer rejects missing required slots, unqualified/mismatched realization metadata or unsupported sections; it does **not** invent a result.
 
 ## Collection draft via Kristal-Manager / kristal-public
 
-After installing the Manager + SemantiK and Spek/Arketype overlays, the Manager's publication panel provides a Spek Wiki composition action. Its private input bundle is expected to contain one folder per **C3-indexed slug**, with `article.json`, `realizations.json` and `archetype.json`. The `kristal-public` aggregation script checks that every indexed Kristal is accounted for and creates `Home.md`, `_Sidebar.md`, one `Kristal-<slug>.md` per entry, and a `manifest.json` tied to an explicit repository revision.
+In a local Manager + SemantiK + Spek installation, the Manager's publication panel provides a Spek Wiki composition action. Its private input bundle is expected to contain one folder per **C3-indexed slug**, with `article.json`, `realizations.json` and `archetype.json`. The `kristal-public` aggregation script checks that every indexed Kristal is accounted for and creates `Home.md`, `_Sidebar.md`, one `Kristal-<slug>.md` per entry, and a `manifest.json` tied to an explicit repository revision.
 
 A *local* generated collection is still **PRIVATE_NOT_PUBLISHED** and does not prove authorization. The collection script will not push Git or publish the separate Wiki repository.
 
@@ -54,3 +58,8 @@ A *local* generated collection is still **PRIVATE_NOT_PUBLISHED** and does not p
 5. Check the actual GitHub Wiki URL and the pinned public revision; do not treat an offline Markdown draft as a live site.
 
 See [[Publishing the Wiki]], [[Epistemic and Security Boundaries]] and [[Kristal Wiki Architecture]].
+
+
+## Current completion status
+
+As of 2 November 2026, there are 127 preliminary AI compositions but **zero approved state-pinned assignments**. Five source structures were inspected, 122 still await detailed source review, and 19 specialized layout designs remain specifications rather than renderers. No completed 127-Kristal Wiki generation or public push is claimed here.

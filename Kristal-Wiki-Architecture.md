@@ -33,7 +33,7 @@ kristal-public collection and GitHub Wiki (explicit, authorized push)
 | Kristal and `locals/` | Canonical meaning, assertions, identifiers, provenance | Delegate semantic truth to formatting |
 | Kristal-Manager | Explicit selection, intake, readiness, publication orchestration | Assume a layout or text generator grants C1/C2 permission |
 | Kristal Framework / validators | Contracts and qualifying integrity checks | Infer absent evidence |
-| Arketype | Content-structure archetype and compatible editorial layouts | Choose claims or forge missing mandatory slots |
+| Arketype | Structural vocabulary and compatibility profiles for AI-authored editorial plans | Choose claims or forge missing mandatory slots |
 | SemantiK Architect | Plan and realize **provided** communication obligations, traceably | Choose facts, write unrestricted articles, improvise fallback prose |
 | Spek | Bind typed semantic units, frozen realization keys and layout slots | Invent sentences, claim authority or verify external signatures |
 | `kristal-public` | Public, versioned *eligible derived* collection | Become a second canonical source |
@@ -44,15 +44,20 @@ kristal-public collection and GitHub Wiki (explicit, authorized push)
 1. A trusted producer supplies `semantik.kristal-v6.communication-projection/1.0`, containing a portable Kristal v6-compatible state reference, selected assertions and a mapped `communication_request`. The SemantiK `KristalV6Acl` checks selected-assertion `source_refs` and maps to `CommunicationRequest`.
 2. A released SemantiK RuntimeSet attempts realization in the selected language. `CommunicationResult` carries blocks, coverage, deterministic result identity, runtime/profile and source references. Failure is reported, **not** hidden with a template-generated sentence.
 3. An upstream adapter binds approved results to the exact keys used by `kristal.layout-article-source/0.1` and `kristal.layout-realizations/0.1` (`channel: semantik_architect`).
-4. The optional `spek.wiki-archetype-templates/1.0` registry admits the section layout for the selected Arketype. Spek validates slots and emits private `spek.wiki-draft/1.0` Markdown.
+4. The AI-authored composition register identifies ordered, compatible sections. The `spek.wiki-archetype-templates/1.0` profiles constrain allowable section layouts for the selected Arketype. Spek validates slots and emits private `spek.wiki-draft/1.0` Markdown.
 5. The collection stage can aggregate by C3 index and pin a Git revision; publication still requires independently checked authorization and a separate push.
 
 **Compatibility note:** a v9 state snapshot is not directly the SemantiK v6 communication request. An upstream, provenance-preserving projection is required; merely changing a version string is not valid integration.
 
-## Current implementation boundary
+## Current implementation boundary — 2 November 2026
 
-- **Spek baseline 0.5.0:** eight typed HTML/PDF/TeX layouts, not a GitHub Wiki generator.
-- **Optional overlay:** Markdown draft renderer, 19 Arketype profiles, CLI and Manager/`kristal-public` private-draft integration.
-- **Still missing:** automatic trusted assertion-to-request-to-realization-to-article mapping for the real Kristals, independent approval/attestation verification and final Wiki deployment.
+- **Rendering:** eight executable typed layouts and private Wiki Markdown draft support in the integrated Spek package.
+- **Editorial designs:** 19 candidate recipes and 127 AI-authored individual plans, with five deeper structural reviews.
+- **Not renderable yet:** 19 specialized layout designs, such as networks, ledgers and trajectories.
+- **Not approved:** `kristal-assignments.json` contains no verified, state-pinned assignments.
+- **Still missing:** reviewed assertion-to-request-to-realization-to-article mapping for actual publication, qualified SemantiK RuntimeSet coverage, independent authorization/attestation verification and live Wiki deployment.
 
 See [[Wiki Templates by Archetype]], [[Wiki Draft Workflow]], [[SemantiK Integration]] and [[Epistemic and Security Boundaries]].
+
+
+**Authority clarification:** AI produces the structural composition **outside Spek**. Spek reads the explicit register, validates supplied typed sections and compiles; it does **not** infer templates by scanning Kristal folders. See [[127 Kristal Composition Registry]] and [[Spek Studio User Guide]].

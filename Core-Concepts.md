@@ -31,3 +31,8 @@ Local build, language verification, scientific review, disclosure authorization,
 ## Arketype profile and Wiki page
 
 An Arketype profile is a content-structure compatibility choice, **not** a new Spek layout contract. In the optional Wiki extension it constrains which of the eight Spek layouts may appear in a page. Spek assembles the selected sections into GitHub Wiki Markdown only after the upstream owner has supplied typed units and realizations. See [[Wiki Templates by Archetype]].
+
+
+## AI-authored composition versus approved assignment
+
+The 19 reusable editorial compositions and 127 preliminary Kristal plans are **authored by the AI outside Spek**. Spek reads and displays them, but it does not infer them or consider them authorization. A separate approved assignment would pin an exact source state, selected assertions and layout bindings. Currently no such per-Kristal assignment has been approved. See [[127 Kristal Composition Registry]].

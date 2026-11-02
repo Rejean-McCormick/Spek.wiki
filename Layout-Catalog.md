@@ -17,9 +17,9 @@ The precise required/optional slots and per-slot cardinalities **must be read fr
 
 ## Which layout for a Kristal Wiki page?
 
-The optional Arketype Wiki overlay records 19 Arketype profiles with preferred and admitted layouts in `wiki-templates/archetype-profiles.json`. It **does not add new slot rules** or derive scientific facts from a page template. A single article can contain several compatible sections.
+The Wiki integration records 19 Arketype profiles with preferred and admitted layouts in `template_library/wiki/archetype-profiles.json`. It **does not add new slot rules** or derive scientific facts from a page template. A single article can contain several compatible sections.
 
-See [[Wiki Templates by Archetype]] and [[Wiki Draft Workflow]]. Specialized graph, taxonomy, mathematical and topological representations may need a new versioned Spek layout rather than an artificial conversion to an existing one.
+See [[Wiki Templates by Archetype]] and [[Wiki Draft Workflow]]. The current Spek library contains **19 specifications for specialized layouts**, not yet implemented; they require a tested renderer before use. See [[Five Structural Reviews]] and [[Template Library and AI Compositions]].
 
 ## Implementing new layouts
 

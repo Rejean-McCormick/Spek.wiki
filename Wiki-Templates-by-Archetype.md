@@ -1,8 +1,8 @@
 # Wiki Templates by Arketype
 
-**Contract:** `spek.wiki-archetype-templates/1.0` (optional overlay; not shipped in the clean Spek 0.5.0 snapshot).
+**Contract:** `spek.wiki-archetype-templates/1.0` in the Spek Wiki integration; historical unmodified Spek 0.5 checkouts did not include it.
 
-Arketype describes **what kind of structured content** a Kristal page has; Spek describes **how that content can be represented** with typed slots. A profile is a compatibility constraint, not a replacement for the actual eight Spek `layouts/*.json` contracts.
+Arketype supplies a structural vocabulary for the **AI-authored editorial decision**; Spek describes **how that content can be represented** with typed slots. A profile is a compatibility constraint, not a replacement for the actual eight Spek `layouts/*.json` contracts.
 
 ## Registry — all 19 Arketype profiles
 
@@ -40,11 +40,14 @@ Taxonomies, topology, mathematical notation, graph relationships and similar spe
 
 ## Where profiles live
 
-After installing the overlay:
+In the integrated Spek package:
 
-- `Spek/wiki-templates/archetype-profiles.json` — authoritative compatibility table.
-- `Spek/wiki-templates/archetype-binding.example.json` — typed per-Kristal declaration example.
-- `Spek/docs/KRISTAL_WIKI_TEMPLATES.md` — normative implementation instructions.
+- `Spek/template_library/wiki/archetype-profiles.json` — compatibility table for 19 archetypes.
+- `Spek/template_library/wiki/archetype-binding.example.json` — per-Kristal binding example.
+- `Spek/template_library/wiki/composition-registry.json` and `compositions/` — 19 reusable candidate recipes.
+- `Spek/template_library/wiki/kristal-ai-proposals.json` — 127 preliminary Kristal-specific plans.
+- `Spek/template_library/wiki/kristal-assignments.json` — approved-assignment register, currently empty.
+- `Spek/docs/KRISTAL_WIKI_TEMPLATES.md` — implementation details.
 
 List what the installed CLI admits:
 
@@ -53,3 +56,8 @@ python -m spek list-wiki-templates
 ```
 
 See [[Layout Catalog]], [[Kristal Wiki Architecture]] and [[Wiki Draft Workflow]].
+
+
+## From archetype hint to a real Kristal plan
+
+The **AI**, not Spek, authors the editorial combination for each Kristal. The 127 proposals are in [[127 Kristal Composition Registry]], and five of them have deeper reviews in [[Five Structural Reviews]]. The preferred layout in this table is only an admissibility hint: **Spek never automatically promotes it into an assignment**.
