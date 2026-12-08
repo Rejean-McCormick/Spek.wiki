@@ -6,7 +6,7 @@ No. It composes *existing short expressions* into a structure with defined argum
 
 ### Does Spek write scientific paragraphs?
 
-Not yet. Its central proposition is that a reader can understand many scientific ideas faster through reproducible result cards, argument maps and comparisons rather than invented transitions in free-form prose.
+Spek composes explicit realizations into declared discourse movements and paragraph groups. The recursive HTML/Markdown renderer can organize supplied phrases; it does not invent scientific paragraphs or implicit connective text. SemantiK remains the realization provider. See [[Recursive-Discourse-Contracts]].
 
 ### Can I reuse a layout across research projects?
 
@@ -14,7 +14,7 @@ Yes. Slot contracts and dedicated renderers can be reused with different semanti
 
 ### Can I publish in other languages?
 
-The current prototype explicitly supports English, French, and Italian. More languages require realization inputs, localized labels, tests and review; they are not automatically supported by SemantiK's experiments.
+The historical article prototype had English, French and Italian channels. The current registry-first multilingual path requires pinned semantic inputs, explicit language realizations and review per candidate. The Agriculture FR/EN private pilot has recorded 192 realizations in the 28 November handoff, but full registry attachment and publication remain separate gates. See [[Agriculture-Multilingual-Pilot]].
 
 ### Does `--production` make the research certified?
 
@@ -55,4 +55,4 @@ Not as approved assignments. The AI authored **127 preliminary proposals** from 
 
 ### Are the 19 specialized templates implemented?
 
-No. They are structural **design specifications only**, not compiled Spek layouts. Only the eight layouts in `layouts/` are executable. See [[Five Structural Reviews]].
+The historical 19 specialized designs and eight original layouts are a different registry from the 62 recursive rhetorical templates. The November source records 27 layouts/designs in the combined library and 62 implemented discourse models for private HTML/Markdown previews. A registered layout or rhetorical template does not establish that every specialized layout has a complete qualified renderer, nor that any particular Kristal is approved. See [[Template-Library-and-AI-Compositions]] and [[Recursive-Discourse-Contracts]].

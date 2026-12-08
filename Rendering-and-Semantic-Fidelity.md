@@ -2,6 +2,30 @@
 
 Spek's editorial form must never cause a loss of scientific identity. Since v0.2, rendering proceeds from a single typed, language-specific projection: **`SpekDocument`** (`spek.document/0.2`).
 
+## Accessibility and representation (source FR)
+
+> Source: `docs/COMPOSITION_RECURSIVE_VNEXT/05_RENDU_ET_ACCESSIBILITE.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.
+
+### Sorties
+
+- **HTML** : titres structurants, paragraphes, listes, `<figure>` et notes selon le rôle de surface ; CSS à variables dont `--brand-primary: #1E6864`. Les composants répétés ne génèrent pas nécessairement une boîte chacun.
+- **Markdown GitHub Wiki** : titres de vrai niveau seulement, texte en gras pour emphase, listes lisibles ; supprimer métadonnées et empreintes du contenu public. Vérifier l'absence de HTML brut secret.
+- **LaTeX/PDF** : éléments correspondants (paragraphes, emphase, environnements de listes), sans tronquer des qualifications et sans supposer que la mise en colonnes est toujours réalisable en petit format.
+- **Écran étroit et impression** : passage `two_column` → `stack` sans modifier contenu, ordre ni portée.
+
+### Invariants d'accessibilité
+
+- Un `h1` pour le titre du document, niveaux de sections cohérents et ancres stables ; pas d'utilisation de `<strong>` comme seul moyen d'exposer un vrai chapitre.
+- Liens de sommaire navigables au clavier, focus visible, contraste suffisant avec `#1E6864`.
+- Les comparaisons ont un ordre de lecture linéaire, même en colonnes ; les preuves numérotées exposent leur ordre logique au lecteur d'écran.
+- Aucune preuve ou limite rendue uniquement par la couleur ou par une icône.
+- Les textes alternatifs factuels, s'il y en a, sont soumis à la même contrainte de réalisation/approbation ; Spek ne doit pas inventer de faits dans `alt`.
+- Une bascule « vue technique » appartient à l'atelier **privé**, jamais à l'HTML destiné à publication.
+
+### Exposition des détails d'implémentation
+
+Dans les pages lecteur, bannir les formes `referent:`, `urn:...`, `string:`, `layout-id@version`, les chemins locaux, les hash et les clés d'obligation. Les tests doivent scanner les sorties **entières**, y compris attributs, commentaires, JavaScript inline et données sérialisées, sans supposer qu'un élément `display:none` protège quoi que ce soit.
+
 ## One model, multiple readers
 
 ```text

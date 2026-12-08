@@ -2,6 +2,47 @@
 
 A Spek layout is a versioned contract for **what typed information can be represented**, not a generic request to write prose. Layouts may arrange content, but may not select Kristal assertions or fill missing evidence or uncertainty.
 
+## Recursive rendering structure (source FR)
+
+> Source: `docs/COMPOSITION_RECURSIVE_VNEXT/05_RENDU_ET_ACCESSIBILITE.md`. The scope, version and qualification limits of the cited source apply; no tests were rerun for this wiki update.
+
+### Trois hiérarchies séparées
+
+1. **Composition** : parent/enfant et ordre des slots ; sans incidence directe sur les balises HTML.
+2. **Rhétorique** : thèse, preuve, opposition, synthèse, précaution ; rôle communicatif, pas nécessairement un titre.
+3. **Document sémantique** : niveaux réels des sections pour lecteurs d'écran, sommaire et navigation (`h1`…`h6`).
+
+Le renderer respecte les trois. Un `heading` logique de template peut devenir une phrase principale visible en gras **seulement si** sa politique de présentation le prescrit et si le vrai document conserve une structure de titres accessible.
+
+### Propriétés de rendu proposées
+
+```json
+{
+  "visual_role": "lead_sentence",
+  "surface": "paragraph",
+  "emphasis": "strong",
+  "show_template_label": false,
+  "show_slot_label": false,
+  "join_mode": "block",
+  "layout_variant": "flow"
+}
+```
+
+Exemple non normatif. Valeurs proposées : `visual_role ∈ {section_heading, lead_sentence, paragraph, supporting_sentence, qualification, caption, hidden_navigation_label}`. `layout_variant ∈ {flow, two_column, stack, compact_list, timeline}` selon la famille et le format. Les valeurs doivent être versionnées et validées ; pas de CSS libre dans des contrats importés.
+
+### Politique d'affichage par défaut
+
+| Élément interne | Surface lecteur par défaut | Détail interne visible ? |
+| --- | --- | --- |
+| Document Wiki | Titre principal et sommaire accessibles | Non |
+| Groupe rhétorique `argument` | Bloc narratif sans carte superflue | Non |
+| Thèse | Première phrase saillante | Non |
+| Trois preuves | Trois énoncés/liste compacte, ordre prescrit | Non |
+| Objection | Phrase/encadré explicite, non escamotable | Non |
+| Incertitude | Qualification visible | Non |
+| Référence source autorisée pour divulgation | Lien éditorial compréhensible | Identifiants techniques non exposés |
+| `source_digest`, `runtime_set`, `request_id`, `local_path` | Aucun | Jamais, même dans le DOM caché |
+
 ## Contract example
 
 ```json

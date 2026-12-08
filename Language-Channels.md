@@ -1,5 +1,7 @@
 # Language Channels
 
+> **December 7 snapshot:** start with [[Registry-First-Orchestration]] for the current private registry-to-page path, [[Recursive-Discourse-Contracts]] for recursive templates and [[Agriculture-Multilingual-Pilot]] for pilot limitations. Existing examples and qualification claims retain their original scope.
+
 Each Spek phrase is supplied by **either SemantiK Architect or preconstructed AI text**, independently of which connector supplied the knowledge. Spek itself does not invent the sentence.
 
 - **SemantiK Architect:** short expressions can carry `request_id` and `runtime_set_id`; `qualified` is reserved for claimed SemantiK runtime qualification. Spek does not authenticate that runtime attestation.

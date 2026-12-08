@@ -1,5 +1,12 @@
 # Article Source Format
 
+## Snapshot contract reference
+
+[Contract shapes in the snapshot](Snapshot-Contract-Reference). Structural and interop descriptors; no guarantee of semantic faithfulness or publication rights.
+
+**Snapshot references:** `template_library/wiki/kristal-assignment.schema.json`, `interop/dik-federation-interface-0.1.schema.json`, `integrations/konstellation_light/contract.schema.json`.
+
+
 The article source is a **derived editorial adapter**, not the canonical Kristal data format. It binds already selected content into Spek slots; it is not a raw Kristal→article inference format.
 
 ## Main sections

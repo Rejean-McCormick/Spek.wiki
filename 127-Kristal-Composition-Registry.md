@@ -1,5 +1,7 @@
 # 127 Kristal Composition Registry
 
+> **December 7 snapshot:** start with [[Registry-First-Orchestration]] for the current private registry-to-page path, [[Recursive-Discourse-Contracts]] for recursive templates and [[Agriculture-Multilingual-Pilot]] for pilot limitations. Existing examples and qualification claims retain their original scope.
+
 **This is an AI-authored editorial proposal register, not an automatic Spek classifier or a registry of approved releases.** It was built from the `scan-20261102-151729-edac94.zip` Manager inventory and subsequently revised using five supplied portable-state snapshots.
 
 ## Coverage and status

@@ -1,5 +1,7 @@
 # Getting Started
 
+> **December 7 snapshot:** start with [[Registry-First-Orchestration]] for the current private registry-to-page path, [[Recursive-Discourse-Contracts]] for recursive templates and [[Agriculture-Multilingual-Pilot]] for pilot limitations. Existing examples and qualification claims retain their original scope.
+
 ## Requirements
 
 - Python 3.10 or newer.

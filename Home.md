@@ -1,8 +1,28 @@
 # Spek — Wiki
 
+> **Multilingual design:** the target architecture and implementation backlog are distinct from release evidence.
+
+- [Architecture multilingue cible](Architecture-multilingue-cible)
+
 **Structured knowledge. Reusable forms. Multilingual publications.**
 
-Spek is a local-first semantic publishing and layout engine. It uses **eight executable typed layouts** and already supplied language realizations to compose HTML, PDF, XeLaTeX and, with the Wiki integration, private GitHub Wiki Markdown drafts. Its Source Explorer exposes provenance. Spek does **not** decide facts, choose templates by analyzing Kristals, generate missing prose or authorize publication.
+Spek is a local-first semantic publishing and layout engine. It has two distinct rendering contracts: the historical typed-article compiler (eight base layouts, HTML/PDF/XeLaTeX and private Wiki drafts) and a recursive composition engine (62 rhetorical definitions, private HTML/Markdown). Both consume explicitly supplied semantic selections and realizations. The 19 additional specialized layout designs are not equivalent to executable recursive templates. Its Source Explorer exposes provenance. Spek does **not** decide facts, choose templates by analyzing Kristals, generate missing prose or authorize publication.
+
+## Architecture reading path
+
+[Standalone architecture](Standalone-Architecture) · [Discourse contracts](Recursive-Discourse-Contracts) · [SemantiK exchange](SemantiK-Integration)
+
+## Current snapshot — December 7, 2026
+
+Package metadata declares **0.5.0**; later cumulative overlays add registry-first orchestration and recursive discourse contracts without establishing a new production release. Start with [[Registry-First-Orchestration]], [[Recursive-Discourse-Contracts]] and [[Agriculture-Multilingual-Pilot]]. No template inference, approval, canonical mutation or publication follows from these additions.
+
+## Current production path: inspect registries first
+
+Use the registered proposal and reviewed source, declare the section/layout/recursive-instance/leaf bindings, obtain explicit SemantiK request/result pairs, then validate the private Spek output. Do not rebuild a library or substitute a generic renderer for a missing specialized layout. The 28 November Agriculture report records 96 KA and 192 FR/EN realizations, but not a complete registry-to-specialized-layout qualification; six `limits` bindings remain to resolve.
+
+- [Registry-first orchestration](Registry-First-Orchestration)
+- [Agriculture multilingual pilot](Agriculture-Multilingual-Pilot)
+- [Local build and verification](Local-Build-and-Verification)
 
 ## I want to…
 
@@ -13,12 +33,12 @@ Spek is a local-first semantic publishing and layout engine. It uses **eight exe
 - **Preview a real article with supplied realizations:** [[Getting Started]] and [[Wiki Draft Workflow]].
 - **Understand the publication boundary:** [[Kristal Wiki Architecture]] and [[Publishing the Wiki]].
 
-## State of the AI-authored Kristal Wiki project — 2 November 2026
+## Registry baseline — 2 November 2026 (historical counts)
 
-| Asset | Current state |
+| Asset | Recorded state on 2 November |
 | --- | --- |
 | Spek rendering engine | **8 executable layouts**; article/source compiler and local preview |
-| `template_library/` | Five families; `wiki/` active and the other four declared/reserved |
+| `template_library/` | `wiki/` and `rhetorical/` implemented; `educational/`, `scientific/`, `report/`, `book/` reserved |
 | Arketype editorial recipes | **19 candidate compositions** based on the Arketype structural vocabulary |
 | Kristal-specific proposals | **127 AI-authored preliminary proposals** from the Manager inventory |
 | Source-based structural reviews | **5** (`AI`, `Accounting`, `Aerospace`, `Aging`, `Agriculture`); **122** await detailed sources |

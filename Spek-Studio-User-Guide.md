@@ -1,6 +1,6 @@
 # Spek Studio User Guide
 
-The desktop atelier is a **local preview and template-management application**, launched with `START_SPEK.bat`, `OUVRIR_SPEK.cmd` or `Spek_Template_Manager.pyw` from the Spek repository. It does not connect to GitHub, make semantic selections or invoke SemantiK Architect on its own.
+The desktop atelier is a local preview and template-management application, launched with `START_SPEK.bat`, `OUVRIR_SPEK.cmd` or `Spek_Template_Manager.pyw` from the Spek repository. The typed-article path and the optional recursive composition preview are different operations. Neither selects canonical facts, approves a mapping or publishes to GitHub. For current production work, inspect the registry before opening or building an article.
 
 ## Choose the task you actually want
 
@@ -32,17 +32,31 @@ If the application says **no approved assignment**, that is accurate. `kristal-a
 You can test the compiler from a terminal:
 
 ```powershell
-cd C:\mycode\Kristal\Spek
+cd C:\mycode\Spek_Semantic-publishing\Spek
 py -3 -m spek check --source examples/article.json --realizations examples/realizations.json --layouts layouts
 py -3 -m spek build --source examples/article.json --realizations examples/realizations.json --layouts layouts --languages fr --formats html --out dist-preview
 ```
 
 ## Path C — Manage templates
 
-- The five families live under `template_library/`: `wiki/`, `educational/`, `scientific/`, `report/`, `book/`. Only the Wiki family is currently declared implemented; the other four are reserved.
+- The historical editorial families live under `template_library/`: `wiki/`, `educational/`, `scientific/`, `report/`, `book/`. The separate `rhetorical/templates/` catalog contains 62 recursive definitions. The presence of a category does not qualify every layout or end-to-end workflow.
 - The **eight executable layout contracts** remain in `layouts/` at the Spek repository root.
 - The manager provides browsing, editing and validation safeguards, including backups and checks against incompatible changes. The **Advanced · JSON Editor** is for intentional manual changes, not for editing canonical Kristal data.
 - The 19 AI compositions and 127 AI proposals describe editorial intentions; Spek **does not infer a new composition** when you browse a Kristal.
+
+## Path D — Recursive private preview and production inspection
+
+Use the optional recursive preview in the SemantiK options of the Wiki preview tab when an explicit composition instance and realization bundle already exist. The typed `article.json` route is not interchangeable with a recursive `spek.composition-instance/1.0`.
+
+For current registry-first development, use the actual checkout root and inspect the commands before running them:
+
+```powershell
+py -3 scripts/orchestrer_registre_spek.py --help
+py -3 scripts/piloter_agriculture_registres.py --help
+py -3 -m spek compose-check --instance PATH_TO_INSTANCE.json
+```
+
+The owner's registry guide names `inspect`, `scaffold`, `check` and `build`; use its exact inputs rather than inventing a new plan. The recursive checks establish local structure. A SemantiK result must match the explicitly supplied request and source IDs; even a successful local preview is neither publication nor a canonical update. See [Local build and verification](Local-Build-and-Verification).
 
 ## Why buttons may be disabled
 

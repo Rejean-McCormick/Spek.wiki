@@ -1,6 +1,24 @@
 # SemantiK Architect Integration
 
+## Educational policy pilot — cross-repository declaration check (V11)
+
+Spek receives reviewed claim selection, typed language realizations and citations, producing local article projections and a private site preview. It does not translate the Wikipedia dump into articles or authorize public deployment. Five targeted handoff/recursive/editorial/multilingual test files passed 48 tests on 2026-12-08.
+
+Five supplied owner handoff files declare the same 14 shared fields, including `koa.unesco-mt1-10-repo-handoff/1.0`, branch `unesco-mt1-10`, baseline 41 concepts, 14 target locales (`en fr es de nl sv da no nn fi et af it pt`), one branch Kristal with article projections, unreviewed Wikidata candidates, `NOT_PROVEN_FOR_ALL_14`, and `CANDIDATE_INTEGRATION_ONLY`. Automatic exact match, canonical write, public upload and deployment are all false. This is field-by-field agreement of declarations, not proof that a complete branch graph, source XML extraction or 14-language runtime is available.
+
+> **December 7 snapshot:** start with [[Registry-First-Orchestration]] for the current private registry-to-page path, [[Recursive-Discourse-Contracts]] for recursive templates and [[Agriculture-Multilingual-Pilot]] for pilot limitations. Existing examples and qualification claims retain their original scope.
+
 **SemantiK Architect articulates explicitly selected meaning. Spek composes the supplied results.** SemantiK is not a fact selector or a page-layout engine; Spek is not a natural-language generator.
+
+## Private exchange and failure boundaries
+
+Recursive instances bind leaves to exact `communication_request_ref` files and distinct realization keys. A private editorial lock must preserve input identity and source obligations. SA's verifier checks the package, but not the existence or conformance of a matching GF RuntimeSet. A successful lock check is not a realization, and a valid realization is not an editorial or publication approval.
+
+Use `compose-check` to validate an instance; `compose-dialogue` to prepare leaf dialogue; `compose-import-semantik` to import Request/Result pairs; `compose-preview` to render a private preview. The adapter checks coverage, language, sources and result identity, reusing the existing transfer rules. A missing or incompatible result blocks the affected preview rather than inviting Spek to invent prose. The historical typed article-source path remains independent.
+
+The recipient SA contract is still `CommunicationRequest/1.0`; a generic raw v11 graph-to-SA conversion cannot be inferred from this handoff.
+
+**Source basis (7 December snapshot):** `Spek/docs/COMPOSITION_RECURSIVE_VNEXT/11_ETAT_DU_CODE_LIVRE.md`; `Spek/spek/composition/semantik_adapter.py`; `SemantiK_Architect/docs/24_SPEK_HANDOFF_PRIVATE_CONTRACT.md`; `SemantiK_Architect/docs/26_BRANCH04_LANGUAGE_HANDOFF.md`. Source inspection only; no fresh test run.
 
 ## Existing Spek importer (shipped 0.5)
 

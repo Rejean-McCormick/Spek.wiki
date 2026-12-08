@@ -1,5 +1,7 @@
 # Roadmap and Integration Status
 
+> **December 7 snapshot:** start with [[Registry-First-Orchestration]] for the current private registry-to-page path, [[Recursive-Discourse-Contracts]] for recursive templates and [[Agriculture-Multilingual-Pilot]] for pilot limitations. Existing examples and qualification claims retain their original scope.
+
 This page distinguishes what is present in the integrated Spek package from what remains unimplemented, unapproved or unpublished for the Kristal Wiki. It is **not** a certificate of release.
 
 ## Shipped Spek 0.5.0 (as inspected)

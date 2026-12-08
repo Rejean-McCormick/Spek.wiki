@@ -43,3 +43,17 @@
 - [[Roadmap]]
 - [[Wiki Update 2026-11-02]]
 - [[Contributing]]
+
+### Current snapshot — December 7, 2026
+
+- [Registry-first orchestration](Registry-First-Orchestration)
+- [Recursive discourse contracts](Recursive-Discourse-Contracts)
+- [Agriculture multilingual pilot](Agriculture-Multilingual-Pilot)
+
+**December 2026 updates**
+
+- [Architecture multilingue cible](Architecture-multilingue-cible)
+
+- [Contract shapes in the snapshot](Snapshot-Contract-Reference)
+
+- [Page index](Page-Index)

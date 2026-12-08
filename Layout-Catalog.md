@@ -1,5 +1,7 @@
 # Layout Catalog
 
+> **December 7 snapshot:** start with [[Registry-First-Orchestration]] for the current private registry-to-page path, [[Recursive-Discourse-Contracts]] for recursive templates and [[Agriculture-Multilingual-Pilot]] for pilot limitations. Existing examples and qualification claims retain their original scope.
+
 Spek 0.5.0 ships **eight reusable editorial layouts**. The authoritative versioned, typed contracts live in `layouts/*.json` in the main Spek repository; cardinalities and allowed kinds are checked by the compiler. These contracts are shared by HTML, PDF and XeLaTeX rendering.
 
 | Layout ID | Purpose | Typical structure |

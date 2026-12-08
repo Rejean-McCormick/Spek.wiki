@@ -1,5 +1,7 @@
 # Wiki Draft Workflow — Spek + SemantiK + Arketype
 
+> **December 7 snapshot:** start with [[Registry-First-Orchestration]] for the current private registry-to-page path, [[Recursive-Discourse-Contracts]] for recursive templates and [[Agriculture-Multilingual-Pilot]] for pilot limitations. Existing examples and qualification claims retain their original scope.
+
 This guide concerns the **integrated Spek Wiki/Arketype package**, not an unmodified historical Spek 0.5 checkout. The 127 AI proposals are **not** direct `build-wiki` inputs and cannot bypass the approved content hand-off.
 
 ## Before building: select a reviewed plan

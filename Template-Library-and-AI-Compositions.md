@@ -1,5 +1,7 @@
 # Template Library and AI Compositions
 
+> **December 7 snapshot:** start with [[Registry-First-Orchestration]] for the current private registry-to-page path, [[Recursive-Discourse-Contracts]] for recursive templates and [[Agriculture-Multilingual-Pilot]] for pilot limitations. Existing examples and qualification claims retain their original scope.
+
 Spek keeps template families in **one library**. Shared executable layouts are separate from family-specific editorial metadata.
 
 ```text
@@ -22,7 +24,7 @@ Spek/
 └── Spek_Template_Manager.pyw
 ```
 
-The legacy root-level `wiki-templates/` folder is **not** the active library in this version. Do not overwrite personal files when removing an old copy.
+The legacy root-level `wiki-templates/` folder is **not** the active library in this version. The current recursive registry also contains `template_library/rhetorical/templates/*.json` (62 models). The single entry point `scripts/orchestrer_registre_spek.py` verifies explicit source, plan and instance binding. Do not overwrite personal files when removing an old copy.
 
 ## Three levels — do not confuse them
 
@@ -32,14 +34,14 @@ The legacy root-level `wiki-templates/` folder is **not** the active library in 
 
 The distinct **approved assignment** contract would bind an exact Kristal identity and pinned state to selected sections and real assertion references. **None have been approved.**
 
-### Status of specialized layouts
+### Status of specialized layouts and recursive templates
 
-The current engine can render the eight contracts in `layouts/`. The 19 additional designs in `specialized-template-designs.json` are **specifications only**. They include relational networks, taxonomic trees, ledgers, trajectories, state matrices and other structures unsuitable for a generic card. Having a proposed design in the library **does not make it executable**.
+The historical article engine renders eight base contracts. The November registry entry point lists 27 combined layout/design entries and 62 recursive rhetorical templates; the latter have implemented discourse models for private HTML/Markdown previews. These two registries are not interchangeable. The 19 additional designs in `specialized-template-designs.json` are **specifications only**. They include relational networks, taxonomic trees, ledgers, trajectories, state matrices and other structures unsuitable for a generic card. Having a proposed design in the library **does not make it executable**.
 
 ## Quick commands
 
 ```powershell
-cd C:\mycode\Kristal\Spek
+cd C:\mycode\Spek_Semantic-publishing\Spek
 py -3 -m spek list-template-categories
 py -3 -m spek list-wiki-templates
 py -3 -m spek list-wiki-compositions
