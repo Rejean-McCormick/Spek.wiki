@@ -1,5 +1,11 @@
 # Spek — Wiki
 
+<!-- koa-wiki-source-review-20261223:begin -->
+> **Source review — 23 December 2026.** The source confirms private structural review and explicit owner-provided composition proposals; the current UI includes a separate local Wormhole affordance.
+>
+> **Version/scope: ** 0.5.0 (private editorial composition/development candidate). See [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23) for sources, limitations and dated evidence.
+<!-- koa-wiki-source-review-20261223:end -->
+
 > **Multilingual design:** the target architecture and implementation backlog are distinct from release evidence.
 
 - [Architecture multilingue cible](Architecture-multilingue-cible)

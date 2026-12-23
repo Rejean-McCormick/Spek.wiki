@@ -1,5 +1,9 @@
 # Spek Studio User Guide
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The structural preview validates reviewed source coordinates and renders offline, not selecting assertions heuristically, discovering templates or producing substitute prose. It is not a production editorial layout or a SemantiK realization. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 The desktop atelier is a local preview and template-management application, launched with `START_SPEK.bat`, `OUVRIR_SPEK.cmd` or `Spek_Template_Manager.pyw` from the Spek repository. The typed-article path and the optional recursive composition preview are different operations. Neither selects canonical facts, approves a mapping or publishes to GitHub. For current production work, inspect the registry before opening or building an article.
 
 ## Choose the task you actually want

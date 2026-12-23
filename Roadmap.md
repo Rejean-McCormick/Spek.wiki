@@ -1,5 +1,9 @@
 # Roadmap and Integration Status
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The HTML, PDF and XeLaTeX renderers consume a shared document model; registry-first orchestration and recursive discourse contracts remain later development overlays, not a promoted release. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 > **December 7 snapshot:** start with [[Registry-First-Orchestration]] for the current private registry-to-page path, [[Recursive-Discourse-Contracts]] for recursive templates and [[Agriculture-Multilingual-Pilot]] for pilot limitations. Existing examples and qualification claims retain their original scope.
 
 This page distinguishes what is present in the integrated Spek package from what remains unimplemented, unapproved or unpublished for the Kristal Wiki. It is **not** a certificate of release.
